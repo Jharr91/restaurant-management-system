@@ -1,0 +1,8 @@
+M10001,John,pass123,Manager
+W10001,Alice,pass123,Waiter,A1|A2|B1|B2
+W10002,Bob,pass123,Waiter,A3|A4|B3|B4
+W10003,Jim,pass123,Waiter,B5|B6|C5|C6
+C10001,Chris,pass123,Cook
+C10002,Sammy,pass123,Cook
+C10003,Lisa,pass123,Cook
+M10002,Larry,pass123,Manager

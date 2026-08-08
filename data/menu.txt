@@ -1,0 +1,44 @@
+Chicken Nachos,Appetizers,8.50
+Pork Nachos,Appetizers,8.50
+Pork or Chicken Sliders,Appetizers,5.00
+Catfish Bites,Appetizers,6.50
+Fried Veggies,Appetizers,6.50
+House Salad,Salads,7.50
+Wedge Salad,Salads,7.50
+Caesar Salad,Salads,7.50
+Sweet Potato Chicken Salad,Salads,11.50
+Shrimp & Grits,Entrees,13.50
+Sweet Tea Fried Chicken,Entrees,11.50
+Caribbean Chicken,Entrees,11.50
+Grilled Pork Chops,Entrees,11.00
+New York Strip Steak,Entrees,17.00
+Seared Tuna,Entrees,15.00
+Captain Crunch Chicken Tenders,Entrees,11.50
+Shock Top Grouper Fingers,Entrees,11.50
+Mac & Cheese Bar,Entrees,8.50
+Curly Fries,Sides,2.50
+Wing Chips,Sides,2.50
+Sweet Potato Fries,Sides,2.50
+Creamy Cabbage Slaw,Sides,2.50
+Adluh Cheese Grits,Sides,2.50
+Mashed Potatoes,Sides,2.50
+Mac & Cheese,Sides,2.50
+Seasonal Vegetables,Sides,2.50
+Baked Beans,Sides,2.50
+Grilled Cheese,Sandwiches,5.50
+Chicken BLT&A,Sandwiches,10.00
+Philly,Sandwiches,13.50
+Club,Sandwiches,10.00
+Meatball Sub,Sandwiches,10.00
+Bacon Cheeseburger,Burgers,11.00
+Carolina Burger,Burgers,11.00
+Portobello Burger,Burgers,8.50
+Vegan Boca Burger,Burgers,10.50
+Sweet Tea,Beverages,2.00
+Unsweetened Tea,Beverages,2.00
+Coke,Beverages,2.00
+Diet Coke,Beverages,2.00
+Sprite,Beverages,2.00
+Bottled Water,Beverages,2.00
+Lemonade,Beverages,2.00
+Orange Juice,Beverages,2.00

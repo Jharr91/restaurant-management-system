@@ -1,0 +1,31 @@
+2026-04-25 17:39:23 | M10001 | Logged in
+2026-04-25 17:40:16 | M10001 | Failed login attempt
+2026-04-25 17:40:32 | M10001 | Logged in
+2026-04-25 17:41:10 | M10001 | Edited employee: W10002
+2026-04-25 17:41:36 | M10001 | Assigned tables to waiter: W10003
+2026-04-25 17:42:20 | M10001 | Added employee: M10002
+2026-04-25 17:43:32 | W10001 | Logged in
+2026-04-25 17:43:51 | W10001 | Added Vegan Boca Burger to table A1
+2026-04-25 20:15:36 | M10001 | Logged in
+2026-04-25 20:16:24 | W10001 | Logged in
+2026-04-25 20:16:50 | M10001 | Logged in
+2026-04-25 20:25:17 | M10001 | Logged in
+2026-04-25 20:25:43 | W10001 | Logged in
+2026-04-25 20:43:53 | W10001 | Logged in
+2026-04-25 20:45:35 | W10001 | Added Pork Nachos to table A1
+2026-04-25 21:35:08 | W10001 | Logged in
+2026-04-25 21:40:48 | W10001 | Logged in
+2026-04-25 21:42:03 | W10001 | Added Chicken Nachos to table A1
+2026-04-25 21:42:19 | W0001 | Failed login attempt
+2026-04-25 21:42:25 | W0001 | Failed login attempt
+2026-04-25 21:42:34 | W0001 | Failed login attempt
+2026-04-25 21:42:43 | W10001 | Logged in
+2026-04-25 22:05:33 | W10001 | Logged in
+2026-04-25 22:05:40 | W10001 | Added House Salad to table A1
+2026-04-25 22:08:39 | W10001 | Added Curly Fries to table A1
+2026-04-25 22:10:04 | W10001 | Logged in
+2026-04-25 22:17:18 | W10001 | Logged in
+2026-04-25 22:32:21 | W10001 | Failed login attempt
+2026-04-25 23:05:25 | W10001 | Logged in
+2026-04-25 23:37:23 | M10001 | Logged in
+2026-04-26 22:08:00 | M10001 | Logged in
